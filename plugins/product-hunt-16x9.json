@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "1.0",
+  "id": "product-hunt-16x9",
+  "name": "Product Launch 16:9",
+  "author": "frameloop",
+  "description": "High-resolution 16:9 showcase framing with anodized slate paper backdrop, crisp bezel, and snappy spring zoom.",
+  "tags": ["launch", "demo", "16:9", "webm", "showcase"],
+  "backdropId": "studio-slate",
+  "framing": {
+    "aspectRatio": "16:9",
+    "paddingPx": 52,
+    "cornerRadiusPx": 14,
+    "shadowStrength": 0.85,
+    "bezelStyle": "macos-light",
+    "windowTitle": "Product Walkthrough"
+  },
+  "spring": {
+    "stiffness": 225,
+    "damping": 24,
+    "transitionSec": 0.4
+  },
+  "exportSettings": {
+    "gifFps": 15,
+    "gifWidth": 880,
+    "gifMaxDurationSec": 15,
+    "gifDither": false,
+    "gifLoopCount": 0,
+    "webmFps": 60,
+    "webmWidth": 1600,
+    "webmBitrateKbps": 8000
+  }
+}

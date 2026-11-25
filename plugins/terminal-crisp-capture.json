@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "1.0",
+  "id": "terminal-crisp-capture",
+  "name": "Terminal Crisp Capture",
+  "author": "frameloop",
+  "description": "High-legibility dark architectural grid preset tuned for CLI tools and monospace code without dithering blur.",
+  "tags": ["terminal", "cli", "code", "dark", "16:10"],
+  "backdropId": "studio-grid-dark",
+  "framing": {
+    "aspectRatio": "16:10",
+    "paddingPx": 34,
+    "cornerRadiusPx": 10,
+    "shadowStrength": 0.8,
+    "bezelStyle": "macos-dark",
+    "windowTitle": "zsh — local session"
+  },
+  "spring": {
+    "stiffness": 240,
+    "damping": 28,
+    "transitionSec": 0.35
+  },
+  "exportSettings": {
+    "gifFps": 10,
+    "gifWidth": 860,
+    "gifMaxDurationSec": 18,
+    "gifDither": false,
+    "gifLoopCount": 0,
+    "webmFps": 30,
+    "webmWidth": 1280,
+    "webmBitrateKbps": 5000
+  }
+}

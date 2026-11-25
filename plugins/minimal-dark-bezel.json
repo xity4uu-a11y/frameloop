@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "1.0",
+  "id": "minimal-dark-bezel",
+  "name": "Minimal Dark Bezel",
+  "author": "frameloop",
+  "description": "Restrained 4:3 matte obsidian frame with dark macOS bezel for technical docs, issue reports, and release notes.",
+  "tags": ["minimal", "dark", "4:3", "docs", "bezel"],
+  "backdropId": "studio-obsidian",
+  "framing": {
+    "aspectRatio": "4:3",
+    "paddingPx": 44,
+    "cornerRadiusPx": 12,
+    "shadowStrength": 0.9,
+    "bezelStyle": "macos-dark",
+    "windowTitle": "Release Demo"
+  },
+  "spring": {
+    "stiffness": 180,
+    "damping": 26,
+    "transitionSec": 0.45
+  },
+  "exportSettings": {
+    "gifFps": 12,
+    "gifWidth": 800,
+    "gifMaxDurationSec": 15,
+    "gifDither": false,
+    "gifLoopCount": 0,
+    "webmFps": 30,
+    "webmWidth": 1200,
+    "webmBitrateKbps": 5000
+  }
+}

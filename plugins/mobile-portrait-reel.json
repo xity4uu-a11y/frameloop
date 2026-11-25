@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "1.0",
+  "id": "mobile-portrait-reel",
+  "name": "Mobile Portrait Reel",
+  "author": "frameloop",
+  "description": "Vertical 9:16 framing with clean rounded border and compact padding for mobile UI flows and changelogs.",
+  "tags": ["mobile", "portrait", "9:16", "vertical", "ui"],
+  "backdropId": "studio-grid-light",
+  "framing": {
+    "aspectRatio": "9:16",
+    "paddingPx": 36,
+    "cornerRadiusPx": 20,
+    "shadowStrength": 0.65,
+    "bezelStyle": "minimal-border",
+    "windowTitle": ""
+  },
+  "spring": {
+    "stiffness": 185,
+    "damping": 23,
+    "transitionSec": 0.5
+  },
+  "exportSettings": {
+    "gifFps": 14,
+    "gifWidth": 540,
+    "gifMaxDurationSec": 15,
+    "gifDither": false,
+    "gifLoopCount": 0,
+    "webmFps": 30,
+    "webmWidth": 720,
+    "webmBitrateKbps": 4000
+  }
+}

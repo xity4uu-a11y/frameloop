@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "1.0",
+  "id": "github-readme-15s-gif",
+  "name": "GitHub README 15s GIF",
+  "author": "frameloop",
+  "description": "Balanced 16:9 workspace framing tuned for compact 15-second animated GIF89a embeds in GitHub READMEs.",
+  "tags": ["github", "readme", "gif", "16:9", "documentation"],
+  "backdropId": "studio-alabaster",
+  "framing": {
+    "aspectRatio": "16:9",
+    "paddingPx": 40,
+    "cornerRadiusPx": 12,
+    "shadowStrength": 0.7,
+    "bezelStyle": "macos-light",
+    "windowTitle": "frameloop — README Preview"
+  },
+  "spring": {
+    "stiffness": 195,
+    "damping": 25,
+    "transitionSec": 0.45
+  },
+  "exportSettings": {
+    "gifFps": 12,
+    "gifWidth": 800,
+    "gifMaxDurationSec": 15,
+    "gifDither": false,
+    "gifLoopCount": 0,
+    "webmFps": 30,
+    "webmWidth": 1280,
+    "webmBitrateKbps": 4500
+  }
+}
